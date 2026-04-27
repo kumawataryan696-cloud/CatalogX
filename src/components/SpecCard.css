@@ -1,0 +1,30 @@
+.spec-card {
+    background: #141416;
+    border: 1px solid rgba(255,255,255,0.07);
+    border-top: 2px solid var(--accent);
+    border-radius: 10px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    transition: background 0.2s, border-color 0.2s;
+  }
+  
+  .spec-card:hover {
+    background: #1c1c20;
+  }
+  
+  .spec-label {
+    font-size: 10px;
+    font-family: monospace;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #666;
+  }
+  
+  .spec-value {
+    font-size: 18px;
+    font-weight: 500;
+    color: #f0f0f0;
+    line-height: 1.3;
+  }
